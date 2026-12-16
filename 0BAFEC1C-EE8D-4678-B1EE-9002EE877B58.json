@@ -13,6 +13,17 @@
       "IP" : "211.158.111.80",
       "设备码" : "0BAFEC1C-EE8D-4678-B1EE-9002EE877B58",
       "激活码" : "AAAAAAAAAAAAAA-AAAAAABVF3D4GB-X99YBVEY722WCD-PHPCKBBBFHWDN4"
+    },
+    {
+      "设备" : "iPhone",
+      "激活码" : "AAAAAAAAAAAAAA-AAAAAAAVFF9K59-264CYZXPFWN46C-JQY5BCW332FQYB",
+      "IP" : "211.158.111.80",
+      "结果" : "卡密有效",
+      "系统" : "iOS 16.5",
+      "设备码" : "0BAFEC1C-EE8D-4678-B1EE-9002EE877B58",
+      "平台" : "iOS",
+      "时间" : "2026-12-17 04:02:38",
+      "版本" : "1.3.3"
     }
   ],
   "是否锁定" : 1,
