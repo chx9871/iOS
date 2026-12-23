@@ -56,12 +56,15 @@
     "是否有效" : 1
   },
   {
-    "是否激活" : false,
+    "是否使用" : 2,
     "激活主机ip地址" : null,
-    "系统信息" : null,
     "激活码" : "AAAAAAAAAAAAAA-AAAAAABWBKBJTE-4EWGR2N5QLKKXR-N9P79TCQ77MTZE",
+    "是否有效" : 1,
+    "使用设备" : "1B2669C7-BB4D-44B8-AACC-133A2C31C9FA",
+    "使用时间" : "2026-12-24 02:46:06",
     "激活时间" : null,
-    "是否有效" : 1
+    "是否激活" : false,
+    "系统信息" : null
   },
   {
     "是否激活" : false,
